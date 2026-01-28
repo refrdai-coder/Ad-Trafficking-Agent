@@ -1,0 +1,31 @@
+# Ignore everything by default
+*
+
+# Include only what's needed for deployment
+!adk_sequential_agent.py
+!src/
+!src/**/*.py
+!requirements.txt
+
+# Exclude test files
+test_*.py
+*_test.py
+
+# Exclude local development files
+.env
+*.yaml
+*.template.yaml
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+.vscode/
+*.log
+output/
+downloads/
+
+# Exclude deployment scripts (not needed at runtime)
+deploy_agent.py
+check_deployment.py
+

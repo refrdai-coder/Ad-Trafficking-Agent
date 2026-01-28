@@ -1,0 +1,29 @@
+# Core Vertex AI
+google-cloud-aiplatform>=1.38.0
+
+# Google APIs
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+
+# Google Ad Manager (pin versions to avoid resolution hell)
+googleads==48.0.0
+lxml>=5.0.0
+zeep>=4.2.0
+PyYAML>=6.0.1
+
+# Data Processing (pinned to avoid conflicts with googleads)
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+XlsxWriter>=3.1.0
+
+# Other dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+google-generativeai>=0.3.0
+google-cloud-secret-manager>=2.16.0
+google-cloud-logging>=3.8.0
+google-cloud-storage>=2.10.0
+xlrd>=2.0.1

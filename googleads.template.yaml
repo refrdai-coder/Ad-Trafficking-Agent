@@ -1,0 +1,5 @@
+ad_manager:
+  application_name: 'AdTraffickingAgent'
+  network_code: 'INSERT_NETWORK_CODE_HERE'
+  path_to_private_key_file: 'path/to/private/key.json'
+

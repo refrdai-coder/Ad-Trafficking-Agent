@@ -1,0 +1,96 @@
+# =========================
+# SECRETS & CREDENTIALS
+# =========================
+*.json
+!package.json
+!package-lock.json
+googleads.yaml
+credentials.yaml
+token.json
+credentials.json
+*_key.json
+*_sa_key.json
+
+# =========================
+# TEST DATA FILES
+# =========================
+*.xls
+*.xlsx
+*.csv
+!requirements.txt
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =========================
+# VIRTUAL ENVIRONMENTS
+# =========================
+venv/
+ENV/
+env/
+.venv/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# ARCHIVES
+# =========================
+*.rar
+*.zip
+*.tar.gz
+*.7z
+
+# =========================
+# TEMP FILES
+# =========================
+temp_*
+*.tmp
+*.temp
+*.log
+
+# =========================
+# DEBUG/CHECK SCRIPTS (local utilities)
+# =========================
+check_*.py
+debug_*.py
+verify_*.py
+
+# =========================
+# LOCAL BATCH FILES
+# =========================
+*.bat
