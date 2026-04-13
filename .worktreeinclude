@@ -1,0 +1,3 @@
+# Files to copy into new worktrees
+.env
+googleads.yaml
